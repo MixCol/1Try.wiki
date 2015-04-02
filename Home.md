@@ -2,7 +2,7 @@
 with the practical usage of the **tails** distro the question came up?  
 what's an appropriate way to **backup** &| **archive** my data?
 
-i started with some hands-on tries based on the experience of the past, but today i feel quite uncomfortable ...
+i started with some hands-on tries based on the experience of the past, but today i feel quihttps://github.com/MixCol/1Try/blob/master/MixCol_public_key.ascte uncomfortable ...
  
 why?  
 i feel my demand for backup and for archiving changed with the switch to tails. i assume the same way as my needs on the computer environment and internet changed. the original most important reason to change to tails.
@@ -16,3 +16,7 @@ So this could be a great place to get more clear about my thoughts and decisions
 
 how?  
 get more clarity by **writing** explicitly and exchange the **ideas** and **practices** frankly.   
+
+---
+my public key:  
+https://github.com/MixCol/1Try/blob/master/MixCol_public_key.asc
