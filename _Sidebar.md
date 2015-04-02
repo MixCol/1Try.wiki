@@ -1,1 +1,2 @@
-sidebar
+### sidebar
+my sidebar text
