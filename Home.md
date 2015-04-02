@@ -17,6 +17,10 @@ So this could be a great place to get more clear about my thoughts and decisions
 how?  
 get more clarity by **writing** explicitly and exchange the **ideas** and **practices** frankly.   
 
+
+more?  
+https://github.com/MixCol/1Try/wiki/my-environment
+
 ---
 Key fingerprint = 09F7 AF9F 1CBC AB21 769A  7676 EB4B D2DE 68F7 E043  
 [my public key](https://github.com/MixCol/1Try/blob/master/MixCol_public_key.asc)
