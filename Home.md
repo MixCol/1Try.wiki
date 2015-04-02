@@ -17,7 +17,7 @@ So this could be a great place to get more clear about my thoughts and decisions
 how?  
 get more clarity by **writing** explicitly and exchange the **ideas** and **practices** frankly.   
 
-
+----
 more?  
 https://github.com/MixCol/1Try/wiki/my-environment
 
