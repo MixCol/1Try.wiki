@@ -18,7 +18,5 @@ how?
 get more clarity by **writing** explicitly and exchange the **ideas** and **practices** frankly.   
 
 ---
-my public key:  
-pub   4096R/68F7E043 2015-04-02 [expires: 2018-04-01]  
-uid   MixCol (my GitHub Key) <MixCol@users.noreply.github.com>  
+Key fingerprint = 09F7 AF9F 1CBC AB21 769A  7676 EB4B D2DE 68F7 E043  
 [my public key](https://github.com/MixCol/1Try/blob/master/MixCol_public_key.asc)
