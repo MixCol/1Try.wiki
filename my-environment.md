@@ -1,6 +1,10 @@
 # hints to my environment
 
-fortunately i am owning since some weeks a brand new notebook. to gather new experiences i made the following general setup:
-- air-gaped according the secure drop recommendations
-- hard drive formated as plain LUKS drive without any OS
-- only booting from tails usb stick
+a new notebook with general setup / usage: 
+
+----
+- air-gaped station according the secure drop recommendations:  
+    https://github.com/freedomofpress/securedrop/blob/develop/docs/journalist_user_manual.md
+- LUKS encrypted hard drive without OS
+- only booting from tails usb stick  
+    (private data on persistent drive)
