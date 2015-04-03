@@ -4,7 +4,7 @@ the basic idea here is not to discuss the all the yet well known (or can be read
 # what is in:
 - "security" requirements
 - "security" practices
-- keep it simple and stupid ;-)
+- executable code is of significance
 
 # what is out:   
 - basic principles of backups
