@@ -15,11 +15,9 @@ Taking a look at https://tails.boum.org/blueprint/backups/ i recognized i may no
 So this could be a great place to get more clear about my own thoughts and decisions about this topic.
 
 **how to proceed?**  
-get more clarity by explicitly putting down in **writing** and exchange the [**ideas**](ideas) and **practices** frankly.   
+get more clarity by explicitly putting down in **writing** and exchange the [**ideas**](ideas) and [**practices**](practices) frankly.   
 
 ----
-more?  
-https://github.com/MixCol/1Try/wiki/my-environment
 
 ---
 Key fingerprint = 09F7 AF9F 1CBC AB21 769A  7676 EB4B D2DE 68F7 E043  
