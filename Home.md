@@ -12,7 +12,7 @@ now backup &| archiving should be as "secure" as my actual used environment and 
 
 Taking a look at https://tails.boum.org/blueprint/backups/ i recognized i may not be alone ;-)
 
-So this could be a great place to get more clear about my thoughts and decisions about this topic.
+So this could be a great place to get more clear about my own thoughts and decisions about this topic.
 
 how?  
 get more clarity by **writing** explicitly and exchange the [**ideas**](ideas) and **practices** frankly.   
