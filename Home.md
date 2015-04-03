@@ -15,7 +15,7 @@ Taking a look at https://tails.boum.org/blueprint/backups/ i recognized i may no
 So this could be a great place to get more clear about my thoughts and decisions about this topic.
 
 how?  
-get more clarity by **writing** explicitly and exchange the **ideas** [ideas](ideas) and **practices** frankly.   
+get more clarity by **writing** explicitly and exchange the [**ideas**](ideas) and **practices** frankly.   
 
 ----
 more?  
