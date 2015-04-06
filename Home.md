@@ -23,5 +23,4 @@ get more clarity by explicitly putting down in **writing** and exchange the [**i
 these pages are used to improve the clearness of my mind. therefore these pages will be modified and restructured according the hopefully amendment. that's my intended usage. 
 
 ---
-Key fingerprint = 09F7 AF9F 1CBC AB21 769A  7676 EB4B D2DE 68F7 E043  
 [my public key](https://github.com/MixCol/1Try/blob/master/MixCol_public_key.asc)
