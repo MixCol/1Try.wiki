@@ -1,2 +1,5 @@
 ### sidebar
-my sidebar text
+[home](Home)
+[ideas](ideas)
+[practices](practices)
+
