@@ -4,7 +4,7 @@ the **focus** is on handling the **data** and **not** on the **system** environm
 but it is not easy to get a clear view what type of **data** should be in focus.  
 - in the time of **big data** there is a new type of __data__ that is created by your **behaviour** or other __information__ and **distributed** over the net.
 - there is data in rest and in move.
-- there could be data of different __value__, f.e. data classified as public, private, confidential, ...,  data
+- there could be data of different __value__, f.e. data classified as public, private, confidential ...
 
 
 ## what should be in:
