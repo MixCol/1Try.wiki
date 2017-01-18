@@ -1,11 +1,11 @@
 #why this wiki?
-with the practical usage of the **tails** distro the question came up?  
+with the practical usage of more secure **qubes** or  **tails** distros the question came up?  
 what's an appropriate way to **backup** &| **archive** my data?
 
 i started with some hands-on tries based on the experience of the past, but today i feel quite uncomfortable ...
  
 **why?**  
-i feel my demand for backup and for archiving changed with the switch to tails. maybe the same way as my needs on the computer environment and internet changed. probably the original most important reason to change to tails.
+i feel an increased demand for more secure backup and archiving. 
 
 what changed?  
 effective backup &| archiving should be as "secure" as my actual used environment and procedures, without loosing any convenience and trust i learned to love and depend on.
