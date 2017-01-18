@@ -1,2 +1,2 @@
 ### sidebar
-my sidebar text
+[ideas](ideas)

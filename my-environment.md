@@ -2,15 +2,9 @@
 
 a notebook with general setup / usage: 
 
-- air-gaped station according the secure drop recommendations:  
+- no longer __air-gaped__ station according the secure drop recommendations:  
     https://github.com/freedomofpress/securedrop/blob/develop/docs/journalist_user_manual.md
-- LUKS encrypted hard drive without OS
-- only booting from tails usb stick  
-    (private data on persistent drive)
+  due to practical issues
+- LUKS encrypted hard drives and usb sticks
+- booting from usb stick (_tails__ preferred) or from hard disk (__qubes__ preferred)
 
-----
-a notebook with multiple boot options from local disk
-- for internet  
-
-----
-some usb devices & NAS
